@@ -1,0 +1,1 @@
+Following methods are defined within this module.
